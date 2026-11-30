@@ -24,3 +24,6 @@ Kakas : draw.io
 Status Latihan : Pertemuan 6 ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS
 
 
+Identitas : 2406011
+Kakas : draw.io
+Status Latihan : Pertemuan 7 SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
