@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="sKsX8yLW5HNR7dvL6DS--1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Petugas Labolatorium" vertex="1">
+        <mxCell id="sKsX8yLW5HNR7dvL6DS--1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Petugas Laboratorium" vertex="1">
           <mxGeometry height="2634" width="291" x="67" y="89" as="geometry" />
         </mxCell>
         <mxCell id="sKsX8yLW5HNR7dvL6DS--5" edge="1" parent="sKsX8yLW5HNR7dvL6DS--1" source="sKsX8yLW5HNR7dvL6DS--3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="sKsX8yLW5HNR7dvL6DS--4" value="">
@@ -16,7 +16,7 @@
         <mxCell id="sKsX8yLW5HNR7dvL6DS--4" parent="sKsX8yLW5HNR7dvL6DS--1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Membuka Fungsi Kelola data peralatan" vertex="1">
           <mxGeometry height="60" width="120" x="85.5" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="sKsX8yLW5HNR7dvL6DS--8" parent="sKsX8yLW5HNR7dvL6DS--1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Memilih bentuk pengolahaan (tambah, ubah, atau hapus)" vertex="1">
+        <mxCell id="sKsX8yLW5HNR7dvL6DS--8" parent="sKsX8yLW5HNR7dvL6DS--1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Memilih bentuk pengelolaan (tambah, ubah, atau hapus)" vertex="1">
           <mxGeometry height="60" width="120" x="85.5" y="286" as="geometry" />
         </mxCell>
         <mxCell id="sKsX8yLW5HNR7dvL6DS--15" parent="sKsX8yLW5HNR7dvL6DS--1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="mengisi data peralatan baru (dari LAB-UC08)" vertex="1">
@@ -60,7 +60,7 @@
         <mxCell id="sKsX8yLW5HNR7dvL6DS--22" edge="1" parent="sKsX8yLW5HNR7dvL6DS--2" source="sKsX8yLW5HNR7dvL6DS--19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="sKsX8yLW5HNR7dvL6DS--21" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="sKsX8yLW5HNR7dvL6DS--19" parent="sKsX8yLW5HNR7dvL6DS--2" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Menampilkan data peralatan saati ini." vertex="1">
+        <mxCell id="sKsX8yLW5HNR7dvL6DS--19" parent="sKsX8yLW5HNR7dvL6DS--2" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Menampilkan data peralatan saat ini." vertex="1">
           <mxGeometry height="60" width="120" x="85.5" y="874" as="geometry" />
         </mxCell>
         <mxCell id="sKsX8yLW5HNR7dvL6DS--26" edge="1" parent="sKsX8yLW5HNR7dvL6DS--2" source="sKsX8yLW5HNR7dvL6DS--21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="sKsX8yLW5HNR7dvL6DS--25" value="">

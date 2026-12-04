@@ -31,12 +31,12 @@
         <mxCell id="G8tAiCdNA_2_aRCMe3Z1-9" edge="1" parent="G8tAiCdNA_2_aRCMe3Z1-6" source="G8tAiCdNA_2_aRCMe3Z1-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="G8tAiCdNA_2_aRCMe3Z1-14">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-10" connectable="0" parent="G8tAiCdNA_2_aRCMe3Z1-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="[Tidak Dapat Diperoses]" vertex="1">
+        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-10" connectable="0" parent="G8tAiCdNA_2_aRCMe3Z1-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="[Tidak Dapat Diproses]" vertex="1">
           <mxGeometry relative="1" x="-0.075" y="-1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-11" parent="G8tAiCdNA_2_aRCMe3Z1-6" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Pengajuan Dapat Diperoses?" vertex="1">
+        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-11" parent="G8tAiCdNA_2_aRCMe3Z1-6" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Pengajuan Dapat Diproses?" vertex="1">
           <mxGeometry height="110" width="103.12" x="87.82" y="350" as="geometry" />
         </mxCell>
         <mxCell id="G8tAiCdNA_2_aRCMe3Z1-12" edge="1" parent="G8tAiCdNA_2_aRCMe3Z1-6" source="G8tAiCdNA_2_aRCMe3Z1-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="G8tAiCdNA_2_aRCMe3Z1-19">
@@ -81,13 +81,13 @@
         <mxCell id="G8tAiCdNA_2_aRCMe3Z1-20" edge="1" parent="G8tAiCdNA_2_aRCMe3Z1-6" source="G8tAiCdNA_2_aRCMe3Z1-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="G8tAiCdNA_2_aRCMe3Z1-25">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-21" parent="G8tAiCdNA_2_aRCMe3Z1-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Mengubah Stus Pengajuan Menjadi Disetujui Dan Menampilkan Konfirmasi" vertex="1">
+        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-21" parent="G8tAiCdNA_2_aRCMe3Z1-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Mengubah Status Pengajuan Menjadi Disetujui Dan Menampilkan Konfirmasi" vertex="1">
           <mxGeometry height="65" width="163.75" x="57.51" y="840" as="geometry" />
         </mxCell>
         <mxCell id="G8tAiCdNA_2_aRCMe3Z1-22" edge="1" parent="G8tAiCdNA_2_aRCMe3Z1-6" source="G8tAiCdNA_2_aRCMe3Z1-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="G8tAiCdNA_2_aRCMe3Z1-25">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-23" parent="G8tAiCdNA_2_aRCMe3Z1-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Mengubah Stus Pengajuan Menjadi Ditolak Dan Melakukan Konfirmasin Penolakan" vertex="1">
+        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-23" parent="G8tAiCdNA_2_aRCMe3Z1-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Mengubah Status Pengajuan Menjadi Ditolak Dan Melakukan Konfirmasi Penolakan" vertex="1">
           <mxGeometry height="65" width="163.75" x="63.279999999999994" y="1010" as="geometry" />
         </mxCell>
         <mxCell id="G8tAiCdNA_2_aRCMe3Z1-24" edge="1" parent="G8tAiCdNA_2_aRCMe3Z1-6" source="G8tAiCdNA_2_aRCMe3Z1-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;" target="G8tAiCdNA_2_aRCMe3Z1-26">
@@ -105,7 +105,7 @@
         <mxCell id="G8tAiCdNA_2_aRCMe3Z1-28" edge="1" parent="1" source="G8tAiCdNA_2_aRCMe3Z1-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;strokeColor=default;" target="G8tAiCdNA_2_aRCMe3Z1-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-29" connectable="0" parent="G8tAiCdNA_2_aRCMe3Z1-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="[Dapat Diperoses]" vertex="1">
+        <mxCell id="G8tAiCdNA_2_aRCMe3Z1-29" connectable="0" parent="G8tAiCdNA_2_aRCMe3Z1-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="[Dapat Diproses]" vertex="1">
           <mxGeometry relative="1" x="-0.1065" y="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>

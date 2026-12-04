@@ -461,12 +461,12 @@
         <mxCell id="qGywWPabVSkvA9b-ry9s-29" parent="qGywWPabVSkvA9b-ry9s-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" vertex="1">
           <mxGeometry height="40" width="582" y="435" as="geometry" />
         </mxCell>
-        <mxCell id="qGywWPabVSkvA9b-ry9s-30" parent="qGywWPabVSkvA9b-ry9s-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="3. Tidak ada peralatan yang tersedia pada daftar (cabang dari langkah 2)" vertex="1">
+        <mxCell id="qGywWPabVSkvA9b-ry9s-30" parent="qGywWPabVSkvA9b-ry9s-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="3. Peralatan yang dipilih tidak tersedia atau jumlahnya tidak mencukupi (cabang dari langkah 2)" vertex="1">
           <mxGeometry height="40" width="255" as="geometry">
             <mxRectangle height="40" width="255" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="qGywWPabVSkvA9b-ry9s-31" parent="qGywWPabVSkvA9b-ry9s-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="4. Sistem menampilkan pesan tidak ada peralatan yang tersedia" vertex="1">
+        <mxCell id="qGywWPabVSkvA9b-ry9s-31" parent="qGywWPabVSkvA9b-ry9s-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="4. Sistem menyatakan peralatan tidak tersedia dan mengembalikan hasil ke alur pengajuan" vertex="1">
           <mxGeometry height="40" width="327" x="255" as="geometry">
             <mxRectangle height="40" width="327" as="alternateBounds" />
           </mxGeometry>
@@ -479,7 +479,7 @@
             <mxRectangle height="70" width="255" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="qGywWPabVSkvA9b-ry9s-34" parent="qGywWPabVSkvA9b-ry9s-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="Use case selesai jika daftar peralatan beserta status ketersediaannya ditampilkan; jika tidak ada peralatan yang tersedia, use case selesai dengan pesan tersebut." vertex="1">
+        <mxCell id="qGywWPabVSkvA9b-ry9s-34" parent="qGywWPabVSkvA9b-ry9s-32" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="Use case selesai jika ketersediaan peralatan yang dipilih telah diperiksa dan hasilnya disampaikan kepada alur pengajuan; jika peralatan tidak tersedia, pengajuan tidak dilanjutkan." vertex="1">
           <mxGeometry height="70" width="327" x="255" as="geometry">
             <mxRectangle height="70" width="327" as="alternateBounds" />
           </mxGeometry>
@@ -769,12 +769,12 @@
         <mxCell id="Xce27Pzv5V3fl8coKCEs-35" parent="Xce27Pzv5V3fl8coKCEs-1" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" vertex="1">
           <mxGeometry height="59" width="582" y="490" as="geometry" />
         </mxCell>
-        <mxCell id="Xce27Pzv5V3fl8coKCEs-36" parent="Xce27Pzv5V3fl8coKCEs-35" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="7. Petugas menyimpanperubahan" vertex="1">
+        <mxCell id="Xce27Pzv5V3fl8coKCEs-36" parent="Xce27Pzv5V3fl8coKCEs-35" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="7. Petugas menyimpan perubahan" vertex="1">
           <mxGeometry height="59" width="255" as="geometry">
             <mxRectangle height="59" width="255" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Xce27Pzv5V3fl8coKCEs-37" parent="Xce27Pzv5V3fl8coKCEs-35" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="8. Sistem menyimpan perubahan danmenampilkan konfirmasi" vertex="1">
+        <mxCell id="Xce27Pzv5V3fl8coKCEs-37" parent="Xce27Pzv5V3fl8coKCEs-35" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="8. Sistem menyimpan perubahan dan menampilkan konfirmasi" vertex="1">
           <mxGeometry height="59" width="327" x="255" as="geometry">
             <mxRectangle height="59" width="327" as="alternateBounds" />
           </mxGeometry>
@@ -1197,7 +1197,7 @@
             <mxRectangle height="51" width="255" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="rdFKYXNC25B5H0oXzDwJ-10" parent="rdFKYXNC25B5H0oXzDwJ-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="Data peralatan berubah sebagai bentuk khusus dari pengelolaan data peralatan&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="rdFKYXNC25B5H0oXzDwJ-10" parent="rdFKYXNC25B5H0oXzDwJ-8" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="Data peralatan terhapus sebagai bentuk khusus dari pengelolaan data peralatan&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="51" width="300" x="255" as="geometry">
             <mxRectangle height="51" width="300" as="alternateBounds" />
           </mxGeometry>
@@ -1210,7 +1210,7 @@
             <mxRectangle height="52" width="255" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="rdFKYXNC25B5H0oXzDwJ-13" parent="rdFKYXNC25B5H0oXzDwJ-11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="Petugas memilih data peralatan, mengubah datanya, dan menyimpan perubahan; langkah bersama mengikuti Tabel skenario LAB-UC02&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="rdFKYXNC25B5H0oXzDwJ-13" parent="rdFKYXNC25B5H0oXzDwJ-11" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;align=left;spacingLeft=10;" value="Petugas memilih data peralatan, mengonfirmasi penghapusan, dan menyimpan perubahan; langkah bersama mengikuti Tabel skenario LAB-UC02&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="52" width="300" x="255" as="geometry">
             <mxRectangle height="52" width="300" as="alternateBounds" />
           </mxGeometry>

@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="grZR9dvrPUJ27vd_riY4-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Mahasiswa" vertex="1">
+        <mxCell id="grZR9dvrPUJ27vd_riY4-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Kepala Laboratorium" vertex="1">
           <mxGeometry height="1040" width="310" x="450" y="550" as="geometry" />
         </mxCell>
         <mxCell id="grZR9dvrPUJ27vd_riY4-2" edge="1" parent="grZR9dvrPUJ27vd_riY4-1" source="grZR9dvrPUJ27vd_riY4-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=block;endFill=1;" target="grZR9dvrPUJ27vd_riY4-4">

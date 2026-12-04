@@ -10,7 +10,7 @@
         <mxCell id="REZfNbx5XJ6BwKJFZDDi-6" parent="REZfNbx5XJ6BwKJFZDDi-1" style="whiteSpace=wrap;html=1;rounded=0;shape=ellipse;perimeter=ellipsePerimeter;" value="Lihat Jadwal Kuliah" vertex="1">
           <mxGeometry height="70" width="140" x="117" y="376" as="geometry" />
         </mxCell>
-        <mxCell id="HAw08S2EqwMNitUNGksf-6" parent="REZfNbx5XJ6BwKJFZDDi-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Kelola jadwal kuliah" vertex="1">
+        <mxCell id="HAw08S2EqwMNitUNGksf-6" parent="REZfNbx5XJ6BwKJFZDDi-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Kelola Jadwal Kuliah" vertex="1">
           <mxGeometry height="80" width="120" x="537" y="371" as="geometry" />
         </mxCell>
         <mxCell id="REZfNbx5XJ6BwKJFZDDi-10" edge="1" parent="1" source="REZfNbx5XJ6BwKJFZDDi-2" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;endArrow=none;endFill=0;" target="REZfNbx5XJ6BwKJFZDDi-6">
@@ -22,7 +22,7 @@
         <mxCell id="HAw08S2EqwMNitUNGksf-7" edge="1" parent="1" source="HAw08S2EqwMNitUNGksf-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="HAw08S2EqwMNitUNGksf-6" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="HAw08S2EqwMNitUNGksf-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+        <mxCell id="HAw08S2EqwMNitUNGksf-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Admin Akademik" vertex="1">
           <mxGeometry height="60" width="30" x="970" y="402" as="geometry" />
         </mxCell>
       </root>

@@ -48,14 +48,14 @@ Hasil: relasi «extend» perlu dilengkapi condition agar perilaku tambahan hanya
 
 | Butir | Status |
 |---|---|
-| Dua belas tabel skenario LAB tersedia dalam berkas `.md` | Perlu diperbaiki |
-| Skenario alternatif LAB-UC04 sesuai perilaku use case | Perlu diperbaiki |
-| Skenario akhir LAB-UC04 sesuai perilaku use case | Perlu diperbaiki |
-| Skenario SIA-UC07 sampai SIA-UC13 tersedia dalam berkas `.md` | Perlu diperbaiki |
-| Relasi «extend» UC05 ke UC03 memiliki condition | Perlu diperbaiki |
-| Diagram dan berkas Markdown konsisten | Menunggu pemeriksaan ulang |
-| Berkas sumber dapat dibuka kembali | Belum diuji |
-| Ekspor sesuai sumber terkini | Belum diuji |
+| Dua belas tabel skenario LAB tersedia dalam berkas `.md` | Selesai |
+| Skenario alternatif LAB-UC04 sesuai perilaku use case | Selesai |
+| Skenario akhir LAB-UC04 sesuai perilaku use case | Selesai |
+| Skenario SIA-UC07 sampai SIA-UC13 tersedia dalam berkas `.md` | Selesai |
+| Relasi «extend» UC05 ke UC03 memiliki condition | Selesai |
+| Diagram dan berkas Markdown konsisten | Selesai |
+| Berkas sumber dapat dibuka kembali | Belum diuji di draw.io; XML valid |
+| Ekspor sesuai sumber terkini | Belum diuji; P05 berupa tabel, tidak memiliki PNG |
 
 ## 4. Hasil Review Pemeriksa
 
@@ -67,20 +67,20 @@ Hasil: relasi «extend» perlu dilengkapi condition agar perilaku tambahan hanya
 
 | No. | Perbaikan | Berkas yang Diperbarui | Status |
 |---|---|---|---|
-| 1 | Memasukkan 12 tabel skenario LAB secara lengkap | `P05_2406011_LAB_skenario_v01.md` | [Belum/Selesai] |
-| 2 | Memperbaiki alur alternatif dan akhir LAB-UC04 | `P05_2406011_LAB_skenario_v01.md` | [Belum/Selesai] |
-| 3 | Menulis skenario SIA-UC07 sampai SIA-UC13 | `P05_2406011_SIA_skenario_v01.md` | [Belum/Selesai] |
-| 4 | Menambahkan condition pada relasi «extend» | Diagram draw.io terkait | [Belum/Selesai] |
+| 1 | Memasukkan 12 tabel skenario LAB secara lengkap | `P05_2406011_LAB_skenario_v01.md` | Selesai |
+| 2 | Memperbaiki alur alternatif dan akhir LAB-UC04 | `P05_2406011_LAB_skenario_v01.md` dan `P05_2406011_LAB_skenario_v01.drawio` | Selesai |
+| 3 | Menulis skenario SIA-UC07 sampai SIA-UC13 | `P05_2406011_SIA_skenario_v01.md` | Selesai |
+| 4 | Menambahkan condition pada relasi «extend» | Diagram draw.io terkait | Selesai (sudah tercantum pada tabel LAB-UC03) |
 
-**Versi setelah perbaikan:** [isi versi aktual, misalnya v02 jika memang dibuat.]
+**Versi setelah perbaikan:** v01 (revisi isi; nomor versi berkas belum dinaikkan).
 
 ## 6. Hasil Uji Buka Ulang Sumber
 
 | Berkas | Hasil Pengujian |
 |---|---|
-| `P05_2406011_LAB_skenario_v01.md` | [Hasil sebenarnya] |
-| `P05_2406011_SIA_skenario_v01.md` | [Hasil sebenarnya] |
-| Diagram draw.io LAB | [Hasil sebenarnya] |
-| Diagram draw.io SIA | [Hasil sebenarnya] |
+| `P05_2406011_LAB_skenario_v01.md` | Berkas dapat dibaca dan memuat 12 tabel skenario lengkap |
+| `P05_2406011_SIA_skenario_v01.md` | Berkas dapat dibaca dan memuat 7 tabel skenario lengkap |
+| Diagram draw.io LAB | XML valid; belum diuji buka ulang di aplikasi draw.io |
+| Diagram draw.io SIA | XML valid; belum diuji buka ulang di aplikasi draw.io |
 
-**Kesesuaian ekspor:** [Isi hasil pemeriksaan PNG terhadap sumber draw.io terkini.]
+**Kesesuaian ekspor:** P05 berisi tabel skenario, bukan diagram; tidak ada ekspor PNG untuk P05. Isi Markdown sudah diselaraskan dengan tabel pada berkas `.drawio`.

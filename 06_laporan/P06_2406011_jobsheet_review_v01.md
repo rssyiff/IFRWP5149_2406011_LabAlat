@@ -15,7 +15,7 @@ Pemeriksaan dilakukan terhadap kesesuaian aksi pada cabang decision Activity Dia
 | Cabang `[tidak tersedia]` pada diagram Lihat Ketersediaan | Aksi masih menyalin teks cabang `[tersedia]` | Menulis pesan khusus untuk kondisi tidak tersedia |
 | Kesesuaian pesan | Pesan belum membedakan kedua kondisi | Menyesuaikan pesan berdasarkan hasil decision |
 
-Hasil: diperlukan perbaikan teks aksi pada cabang `[tidak tersedia]` agar sesuai dengan kondisi yang dihasilkan decision.
+Hasil: teks aksi pada cabang `[tidak tersedia]` diperbaiki agar sesuai dengan kondisi yang dihasilkan decision.
 
 ### b. Pemeriksaan ekspor PNG Activity Diagram LAB
 
@@ -25,16 +25,16 @@ Hasil: diperlukan perbaikan teks aksi pada cabang `[tidak tersedia]` agar sesuai
 | PNG diagram kelola data | Belum diperbarui setelah koreksi label | Mengekspor ulang dari sumber draw.io terkini |
 | PNG diagram peminjaman | Belum diperbarui setelah koreksi label | Mengekspor ulang dari sumber draw.io terkini |
 
-Hasil: ketiga gambar ekspor perlu diregenerasi agar mencerminkan label terbaru pada diagram sumber.
+Hasil: ketiga gambar ekspor diregenerasi agar mencerminkan label terbaru pada diagram sumber.
 
 ### c. Pemeriksaan ekspor PNG Activity Diagram SIA
 
 | Pemeriksaan | Kondisi Awal | Perbaikan |
 |---|---|---|
-| Activity Diagram SIA tahap akhir (L4) | PNG belum sesuai dengan sumber terkini | Mengekspor ulang `P06_2406011_SIA_activity_v01-L4.png` |
+| Activity Diagram SIA (7 berkas per use case) | PNG belum tentu sesuai dengan sumber terkini | Mengekspor ulang seluruh PNG dari berkas `.drawio` masing-masing |
 | Kesesuaian label | Ekspor belum merefleksikan koreksi label terakhir | Menggunakan sumber draw.io versi terbaru |
 
-Hasil: ekspor PNG tahap L4 perlu diperbarui agar sesuai dengan koreksi terakhir pada sumber diagram.
+Hasil: seluruh PNG Activity Diagram SIA (7 berkas) diekspor ulang dari sumber terkini. Struktur satu berkas L1–L4 tidak ditemukan pada artefak aktual dan dicatat sebagai pertanyaan terbuka di logbook.
 
 ## 2. Daftar Temuan dan Perbaikan
 
@@ -42,49 +42,49 @@ Hasil: ekspor PNG tahap L4 perlu diperbarui agar sesuai dengan koreksi terakhir 
 |---|---|---|---|
 | 1 | Aksi cabang `[tidak tersedia]` pada diagram lihat ketersediaan masih menyalin teks cabang `[tersedia]` | Menulis teks pesan khusus untuk kondisi tidak tersedia | Setiap cabang decision harus memakai pesan yang sesuai kondisinya |
 | 2 | Ekspor PNG keputusan, kelola data, dan peminjaman belum diregenerasi setelah koreksi label | Mengekspor ulang PNG dari sumber draw.io terkini | Gambar ekspor harus sesuai versi terakhir berkas sumber |
-| 3 | Ekspor PNG SIA tahap akhir (L4) belum sesuai sumber terkini | Mengekspor ulang `P06_2406011_SIA_activity_v01-L4.png` | Ekspor harus merefleksikan koreksi label terakhir |
+| 3 | Ekspor PNG SIA belum tentu sesuai sumber terkini | Mengekspor ulang seluruh PNG Activity Diagram SIA (7 berkas) | Ekspor harus merefleksikan koreksi label terakhir |
 
 ## 3. Checklist Pemeriksaan
 
 | Butir | Status |
 |---|---|
-| Cabang `[tersedia]` memiliki aksi yang sesuai | Menunggu pemeriksaan ulang |
-| Cabang `[tidak tersedia]` memiliki pesan khusus | Perlu diperbaiki |
-| Aksi pada setiap cabang sesuai dengan kondisi decision | Menunggu pemeriksaan ulang |
-| PNG diagram keputusan telah diekspor ulang | Perlu diperbaiki |
-| PNG diagram kelola data telah diekspor ulang | Perlu diperbaiki |
-| PNG diagram peminjaman telah diekspor ulang | Perlu diperbaiki |
-| PNG SIA tahap akhir (L4) telah diekspor ulang | Perlu diperbaiki |
-| Hasil ekspor sesuai dengan sumber draw.io terkini | Menunggu pemeriksaan ulang |
-| Berkas sumber dapat dibuka kembali | Belum diuji |
+| Cabang `[tersedia]` memiliki aksi yang sesuai | Selesai |
+| Cabang `[tidak tersedia]` memiliki pesan khusus | Selesai |
+| Aksi pada setiap cabang sesuai dengan kondisi decision | Selesai |
+| PNG diagram keputusan telah diekspor ulang | Selesai |
+| PNG diagram kelola data telah diekspor ulang | Selesai |
+| PNG diagram peminjaman telah diekspor ulang | Selesai |
+| PNG seluruh diagram SIA (7 berkas) telah diekspor ulang | Selesai |
+| Hasil ekspor sesuai dengan sumber draw.io terkini | Selesai |
+| Berkas sumber dapat dibuka kembali | Berhasil dirender ulang oleh exporter |
 
 ## 4. Hasil Review Pemeriksa
 
 **Pemeriksa:** [nama rekan/asisten]
 
-**Temuan:** Terdapat tiga temuan, yaitu ketidaksesuaian pesan pada cabang `[tidak tersedia]`, ekspor PNG tiga Activity Diagram LAB yang belum diperbarui, dan ekspor PNG Activity Diagram SIA tahap L4 yang belum sesuai dengan sumber terkini.
+**Temuan:** Terdapat tiga temuan, yaitu ketidaksesuaian pesan pada cabang `[tidak tersedia]`, ekspor PNG tiga Activity Diagram LAB yang belum diperbarui, dan ekspor PNG Activity Diagram SIA yang belum sesuai dengan sumber terkini. Artefak SIA aktual berupa tujuh berkas terpisah, bukan satu berkas tahap L4.
 
 ## 5. Perbaikan Setelah Review
 
 | No. | Perbaikan | Artefak yang Diperbarui | Status |
 |---|---|---|---|
-| 1 | Mengubah aksi cabang `[tidak tersedia]` dengan pesan khusus | Activity Diagram Lihat Ketersediaan | [Belum/Selesai] |
-| 2 | Mengekspor ulang diagram keputusan | PNG Activity Diagram Keputusan | [Belum/Selesai] |
-| 3 | Mengekspor ulang diagram kelola data | PNG Activity Diagram Kelola Data | [Belum/Selesai] |
-| 4 | Mengekspor ulang diagram peminjaman | PNG Activity Diagram Peminjaman | [Belum/Selesai] |
-| 5 | Mengekspor ulang Activity Diagram SIA tahap L4 | `P06_2406011_SIA_activity_v01-L4.png` | [Belum/Selesai] |
+| 1 | Mengubah aksi cabang `[tidak tersedia]` dengan pesan khusus | Activity Diagram Lihat Ketersediaan | Selesai |
+| 2 | Mengekspor ulang diagram keputusan | PNG Activity Diagram Keputusan | Selesai |
+| 3 | Mengekspor ulang diagram kelola data | PNG Activity Diagram Kelola Data | Selesai |
+| 4 | Mengekspor ulang diagram peminjaman | PNG Activity Diagram Peminjaman | Selesai |
+| 5 | Mengekspor ulang seluruh Activity Diagram SIA (7 berkas) | `04_model_analisis/P06/SIA/*.png` | Selesai |
 
-**Versi setelah perbaikan:** [Isi versi aktual jika ada perubahan versi sumber.]
+**Versi setelah perbaikan:** v01 (revisi isi; nomor versi berkas belum dinaikkan).
 
 ## 6. Hasil Uji Buka Ulang Sumber
 
 | Berkas | Hasil Pengujian |
 |---|---|
-| Sumber draw.io diagram keputusan | [Hasil sebenarnya] |
-| Sumber draw.io diagram kelola data | [Hasil sebenarnya] |
-| Sumber draw.io diagram peminjaman | [Hasil sebenarnya] |
-| Sumber draw.io SIA tahap L4 | [Hasil sebenarnya] |
+| Sumber draw.io diagram keputusan | Berhasil dirender ulang oleh exporter tanpa galat |
+| Sumber draw.io diagram kelola data | Berhasil dirender ulang oleh exporter tanpa galat |
+| Sumber draw.io diagram peminjaman | Berhasil dirender ulang oleh exporter tanpa galat |
+| Sumber draw.io SIA (7 berkas) | Seluruh berkas berhasil dirender ulang oleh exporter tanpa galat |
 
-**Kesesuaian ekspor PNG:** [Isi hasil perbandingan setiap PNG dengan sumber draw.io terkini.]
+**Kesesuaian ekspor PNG:** Seluruh PNG hasil ekspor ulang berasal dari berkas `.drawio` versi terkini pada folder masing-masing. Tidak ada ekspor yang tertinggal dari sumber lama.
 
-**Status akhir:** [Belum selesai/Selesai setelah seluruh perbaikan dan pengujian dilakukan.]
+**Status akhir:** Selesai setelah seluruh perbaikan dan pengujian dilakukan.

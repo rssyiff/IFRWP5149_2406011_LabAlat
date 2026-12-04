@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="mdTwkKXfnR3Io1t-1KLo-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="mahasiswa" vertex="1">
+        <mxCell id="mdTwkKXfnR3Io1t-1KLo-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Mahasiswa" vertex="1">
           <mxGeometry height="1156" width="200" x="241" y="260" as="geometry" />
         </mxCell>
         <mxCell id="mdTwkKXfnR3Io1t-1KLo-2" edge="1" parent="mdTwkKXfnR3Io1t-1KLo-1" source="mdTwkKXfnR3Io1t-1KLo-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="mdTwkKXfnR3Io1t-1KLo-4" value="">
@@ -33,7 +33,7 @@
         <mxCell id="mdTwkKXfnR3Io1t-1KLo-54" edge="1" parent="mdTwkKXfnR3Io1t-1KLo-7" source="mdTwkKXfnR3Io1t-1KLo-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="mdTwkKXfnR3Io1t-1KLo-53" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mdTwkKXfnR3Io1t-1KLo-25" parent="mdTwkKXfnR3Io1t-1KLo-7" style="html=1;align=center;verticalAlign=top;rounded=1;absoluteArcSize=1;arcSize=10;dashed=0;whiteSpace=wrap;fillColor=light-dark(#97D077,#97D077);fontColor=#ffffff;strokeColor=none;" value="&lt;div&gt;Memproses Keputusan&lt;/div&gt;&lt;div&gt;peminjaman&lt;/div&gt;" vertex="1">
+        <mxCell id="mdTwkKXfnR3Io1t-1KLo-25" parent="mdTwkKXfnR3Io1t-1KLo-7" style="html=1;align=center;verticalAlign=top;rounded=1;absoluteArcSize=1;arcSize=10;dashed=0;whiteSpace=wrap;fillColor=light-dark(#97D077,#97D077);fontColor=#ffffff;strokeColor=none;" value="&lt;div&gt;Menyimpan Pencatatan&lt;/div&gt;&lt;div&gt;Pengembalian&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="130" x="93" y="662" as="geometry" />
         </mxCell>
         <mxCell id="mdTwkKXfnR3Io1t-1KLo-56" edge="1" parent="mdTwkKXfnR3Io1t-1KLo-7" source="mdTwkKXfnR3Io1t-1KLo-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="mdTwkKXfnR3Io1t-1KLo-55" value="">
@@ -92,7 +92,7 @@
         <mxCell id="mdTwkKXfnR3Io1t-1KLo-46" edge="1" parent="mdTwkKXfnR3Io1t-1KLo-24" source="mdTwkKXfnR3Io1t-1KLo-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.136;entryY=0.43;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;" target="mdTwkKXfnR3Io1t-1KLo-44">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mdTwkKXfnR3Io1t-1KLo-5" parent="mdTwkKXfnR3Io1t-1KLo-24" style="html=1;align=center;verticalAlign=top;rounded=1;absoluteArcSize=1;arcSize=10;dashed=0;whiteSpace=wrap;fillColor=#97D077;strokeColor=#82b366;" value="&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Menerima Pemberitahuan Pengajuan tidak terpenuhi&lt;/font&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="mdTwkKXfnR3Io1t-1KLo-5" parent="mdTwkKXfnR3Io1t-1KLo-24" style="html=1;align=center;verticalAlign=top;rounded=1;absoluteArcSize=1;arcSize=10;dashed=0;whiteSpace=wrap;fillColor=#97D077;strokeColor=#82b366;" value="&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Mencatat Kondisi Peralatan Tidak Baik/Tidak Lengkap&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="130" x="117" y="659" as="geometry" />
         </mxCell>
         <mxCell id="mdTwkKXfnR3Io1t-1KLo-49" edge="1" parent="1" source="mdTwkKXfnR3Io1t-1KLo-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.772;entryY=0.975;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;endArrow=none;endFill=0;" target="mdTwkKXfnR3Io1t-1KLo-44">
